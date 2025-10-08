@@ -16,7 +16,9 @@ body{
     align-items: center;
     padding:10px;
     margin:30px;
-}
+} 
+
+
 .name{
     font-size: 1.8em;
     text-shadow: 0 0 8px rgba(255, 255, 255, 0.8);
@@ -41,13 +43,7 @@ body{
 .navbar a:hover{
     text-shadow: 0 0 10px white;
 }
-section{
-    margin:70px 80px;
-    padding:10px;
-    font-family: 'Montserrat' ,serif;
-    
 
-}
 section h1{
     margin-bottom:20px;
     font-size:3em;
@@ -57,6 +53,30 @@ section h1{
     font-size: 1.5em;
 }
 .second{
-    margin=bottom: 10px;
+    margin-bottom: 10px;
     
+}
+h2{
+    font-size: 2em;
+    margin-bottom:15px;
+    text-shadow:1px 0 6px rgba(255, 255, 255, 0.8);
+}
+section{
+    padding:80px 20px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    font-family: 'Montserrat' ,serif;
+   
+}
+section.hero{
+    height:100vh;
+}
+.skills li::marker{
+ content: "★ "; 
+ font-size: 1.2em;
+  color: #ff6ec4;
+   
+}
+.skills ul{
+    padding:10px;
+    margin:10px 20px;
 }
